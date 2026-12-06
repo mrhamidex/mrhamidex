@@ -1,94 +1,100 @@
-<div align="center">
+<div align="center"><img src="./banner.png" width="100%" alt="MRHAMIDEX" /><br/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=9D4EDD&center=true&vCenter=true&width=850&lines=POLYGLOT+SOFTWARE+DEVELOPER;BACKEND+ENGINEER;ARCHITECTING+SCALABLE+SYSTEMS;ENGINEERING+BEYOND+CODE." alt="Typing SVG" /><br/><br/>
 
-<img src="./banner.png" width="100%" alt="MRHAMIDEX Banner" />
+<a href="https://github.com/mrhamidex">
+<img src="https://img.shields.io/badge/GitHub-MRHAMIDEX-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://instagram.com/mrhamidex">
+<img src="https://img.shields.io/badge/Instagram-Follow-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+</a>
+<a href="https://t.me/mrhamidex">
+<img src="https://img.shields.io/badge/Telegram-Connect-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
+</a></div><br/>"01 / ABOUT ME"
 
-<br/>
+┌──[mrhamidex@github]─[~]
+└─$ ./identity.sh
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=900&lines=Polyglot+Software+Developer;Backend+Engineer;Building+Scalable+Systems;Engineering+Beyond+Code." alt="Typing SVG" />
+NAME        : HAMID
+ALIAS       : MRHAMIDEX
+ROLE        : Polyglot Software Developer
+FOCUS       : Backend Engineering
+CODING      : Since 2014
+PHILOSOPHY  : Engineering Beyond Code.
 
-<br/><br/>
+I build software with a focus on backend engineering, clean architecture, and scalable systems.
 
-<img src="https://komarev.com/ghpvc/?username=mrhamidex&label=PROFILE+VIEWS&color=7B2CBF&style=for-the-badge" alt="Profile Views" />
+I enjoy exploring different programming languages, designing efficient solutions, and turning complex ideas into practical applications.
 
-</div>
-
----
-
-## 💻 `$ whoami`
-
-```yaml
-name: Hamid
-username: MRHAMIDEX
-role: Polyglot Software Developer
-specialization: Backend Engineering
-experience_since: 2014
-motto: "Engineering Beyond Code."
-```
-
-I'm a software developer focused on backend engineering, system architecture, and building reliable applications.
-
-I enjoy working with multiple programming languages and technologies to solve complex problems and create efficient software solutions.
+My primary focus is writing maintainable code and building systems that are designed to grow.
 
 ---
 
-## ⚡ `$ tech-stack`
+"02 / TECHNOLOGY STACK"
 
-### Programming Languages
+Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=php,python,cs,java,kotlin,dart,c,js,ts" />
-</p>
-
-### Backend & Frameworks
+</p>Backend Engineering
 
 <p>
 <img src="https://skillicons.dev/icons?i=laravel,django,fastapi,dotnet,nodejs,express" />
-</p>
-
-### Databases & Tools
+</p>Databases & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,docker,git,github,linux,vscode" />
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,sqlite,docker,linux,git,github" />
+</p>Development Environment
 
----
+<p>
+<img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,androidstudio" />
+</p>---
 
-## 📊 `$ github-stats`
+"03 / WHAT I DO"
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">⚙️ Backend Development
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mrhamidex&show_icons=true&theme=midnight-purple&hide_border=true" alt="GitHub Stats" />
+Building reliable APIs, backend services, and application logic.
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrhamidex&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Languages" />
+</td>
+<td width="50%" valign="top">🏗️ System Architecture
 
-</div>
+Designing maintainable structures and scalable software systems.
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">🔗 API Engineering
 
-## 🌐 `$ connect`
+Creating structured services and connecting applications.
 
-<div align="center">
+</td>
+<td width="50%" valign="top">🧠 Problem Solving
 
-<a href="https://github.com/mrhamidex">
-<img src="https://img.shields.io/badge/GitHub-MRHAMIDEX-181717?style=for-the-badge&logo=github" />
-</a>
+Using the right language and tools to solve technical challenges.
 
-<a href="https://instagram.com/mrhamidex">
-<img src="https://img.shields.io/badge/Instagram-MRHAMIDEX-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+</td>
+</tr>
+</table>---
 
-<a href="https://t.me/mrhamidex">
-<img src="https://img.shields.io/badge/Telegram-MRHAMIDEX-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
+"04 / GITHUB"
 
-</div>
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=mrhamidex&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9D4EDD&icon_color=00B4D8&text_color=C9D1D9&rank_icon=github" height="165" alt="GitHub Statistics" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrhamidex&layout=compact&hide_border=true&bg_color=0D1117&title_color=9D4EDD&text_color=C9D1D9" height="165" alt="Top Languages" /></div>---
 
----
+"05 / FIND ME ONLINE"
 
-<div align="center">
+<div align="center"><a href="https://github.com/mrhamidex">
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" />
+</a><a href="https://instagram.com/mrhamidex">
+<img src="https://img.shields.io/badge/INSTAGRAM-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+</a><a href="https://t.me/mrhamidex">
+<img src="https://img.shields.io/badge/TELEGRAM-111827?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
+</a><br/><br/>
 
-### Think Deep. Code Smart. Build Beyond.
+<img src="https://komarev.com/ghpvc/?username=mrhamidex&label=VISITORS&color=7B2CBF&style=flat-square" /></div>---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:5A189A,100:3C096C&height=120&section=footer" width="100%" />
+<div align="center">THINK DEEP. CODE SMART. BUILD BEYOND.
 
-</div>
+<sub>Designed & engineered by HAMID · MRHAMIDEX</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10002B,50:5A189A,100:0077B6&height=130&section=footer" width="100%" /></div>
